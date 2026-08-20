@@ -1,0 +1,14 @@
+{
+  "fruit_classes": [
+    "Apple",
+    "Orange",
+    "Banana"
+  ],
+  "storage_types": [
+    "room",
+    "refrigerator",
+    "cold_storage"
+  ],
+  "fruit_validation_accuracy": 1.0,
+  "freshness_validation_accuracy": 1.0
+}
